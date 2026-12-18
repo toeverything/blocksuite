@@ -28,7 +28,7 @@
     "@toeverything/theme": "^1.1.15",
     "@types/mdast": "^4.0.4",
     "lit": "^3.2.0",
-    "minimatch": "^10.0.1",
+    "minimatch": "^11.0.0",
     "rxjs": "^7.8.1",
     "yjs": "^13.6.21",
     "zod": "^3.23.8"
